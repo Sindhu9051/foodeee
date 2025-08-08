@@ -1,0 +1,95 @@
+/* Base (Desktop) styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #ff6347;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+.nav li {
+  margin: 0 15px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  padding: 20px;
+}
+
+.content {
+  flex: 3;
+  margin-right: 20px;
+}
+
+.sidebar {
+  flex: 1;
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+}
+
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* 🔁 Responsive Styles: Mobile-first adjustments */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+  }
+
+  .nav li {
+    margin: 10px 0;
+  }
+
+  .container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .content {
+    margin-right: 0;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .content h2 {
+    font-size: 1.2rem;
+  }
+
+  .sidebar h3 {
+    font-size: 1rem;
+  }
+
+  body {
+    font-size: 0.95rem;
+  }
+}
